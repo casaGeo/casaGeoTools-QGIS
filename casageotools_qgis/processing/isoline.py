@@ -103,9 +103,9 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
     def displayName(self) -> str:
         match self.Mode(self.mode):
             case self.Mode.SINGLE:
-                return self.__tr("Isoline", "Algorithm")
+                return self.__tr("casaGeoIsolines (Single Mode)", "Algorithm")
             case self.Mode.BATCH:
-                return self.__tr("Isoline (batch)", "Algorithm")
+                return self.__tr("casaGeoIsolines (Batch Mode)", "Algorithm")
 
     @override
     def name(self) -> str:
@@ -121,11 +121,22 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
 
     @override
     def shortHelpString(self) -> str:
-        return self.__tr(
-            "Calculates isolines around locations.\n"
-            "The input points will be converted into EPSG:4326 and the resulting isolines are EPSG:4326 polygons. "
-            "There may be multiple output polygons for a single input point.\n"
-        )
+        match self.Mode(self.mode):
+            case self.Mode.SINGLE:
+                return self.__tr(
+                    "Enter the X and Y coordinates of a starting point, "
+                    "or click the three-dot button (…) and select the point on the QGIS map. "
+                    "casaGeoIsolines uses the HERE platform to calculate the area you can reach by car within a specified driving time or distance. "
+                    "Coordinates in other reference systems are transformed to WGS 84 before processing."
+                )
+            case self.Mode.BATCH:
+                return self.__tr(
+                    "Select a point layer in QGIS. "
+                    "For each point in the layer, "
+                    "casaGeoIsolines uses the HERE platform to calculate the area reachable by car within a specified driving time or distance. "
+                    "If the layer uses a different coordinate reference system, "
+                    "its point coordinates are transformed to WGS 84 before processing."
+                )
 
     @override
     def _initAlgorithm(self, configuration: dict[str | None, Any] | None) -> None:

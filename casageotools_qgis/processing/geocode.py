@@ -109,9 +109,9 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
     def displayName(self) -> str:
         match self.Mode(self.mode):
             case self.Mode.SINGLE:
-                return self.__tr("Geocode", "Algorithm")
+                return self.__tr("casaGeoCoder (Single Address)", "Algorithm")
             case self.Mode.BATCH:
-                return self.__tr("Geocode (batch)", "Algorithm")
+                return self.__tr("casaGeoCoder (Batch Mode)", "Algorithm")
 
     @override
     def name(self) -> str:
@@ -124,6 +124,28 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
     @override
     def shortDescription(self) -> str:
         return self.__tr("Geocodes addresses.")
+
+    @override
+    def shortHelpString(self) -> str:
+        match self.Mode(self.mode):
+            case self.Mode.SINGLE:
+                return self.__tr(
+                    "Enter the address components directly in the parameter window. "
+                    "casaGeoCoder uses the HERE platform’s geocoding service to locate the address on the map. "
+                    "A unique exact match yields one result. "
+                    "If the address is ambiguous or no match is available at the requested level of detail, "
+                    "casaGeoCoder returns possible matches ranked by relevance."
+                )
+            case self.Mode.BATCH:
+                return self.__tr(
+                    "Select an address list and assign the fields for the individual address components. "
+                    "If the components are unavailable in separate fields, "
+                    "you can use a single address field as a fallback. "
+                    "casaGeoCoder uses the HERE platform’s geocoding service to locate each address on the map. "
+                    "For each address, a unique exact match yields one result. "
+                    "If an address is ambiguous or no match is available at the requested level of detail, "
+                    "casaGeoCoder returns possible matches ranked by relevance."
+                )
 
     @override
     def _initAlgorithm(self, configuration: dict[str | None, Any] | None) -> None:

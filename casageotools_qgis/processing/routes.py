@@ -110,11 +110,11 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
     def displayName(self) -> str:
         match self.Mode(self.mode):
             case self.Mode.SINGLE:
-                return self.__tr("Routes", "Algorithm")
+                return self.__tr("casaGeoRoutes (Single Mode)", "Algorithm")
             case self.Mode.BATCH:
-                return self.__tr("Routes (batch)", "Algorithm")
+                return self.__tr("casaGeoRoutes (Batch Mode)", "Algorithm")
             case self.Mode.LINESEGMENT:
-                return self.__tr("Routes (line segment)", "Algorithm")
+                return self.__tr("casaGeoRoutes (Straight-Line Distance)", "Algorithm")
 
     @override
     def name(self) -> str:
@@ -138,6 +138,32 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
             case self.Mode.LINESEGMENT:
                 return self.__tr(
                     "Calculate routes between pairs of locations where the origin and destination are specified as a line segment."
+                )
+
+    @override
+    def shortHelpString(self) -> str:
+        match self.Mode(self.mode):
+            case self.Mode.SINGLE:
+                return self.__tr(
+                    "Click the three-dot button (…) next to each input to select the start and destination on the QGIS map. "
+                    "casaGeoRoutes uses the HERE platform to calculate and display the route on the map. "
+                    "Step-by-step route instructions are available on request. "
+                    "Coordinates in other coordinate reference systems are transformed to WGS 84 before processing."
+                )
+            case self.Mode.BATCH:
+                return self.__tr(
+                    "Select a QGIS layer containing the X and Y coordinates of the start and destination for each route. "
+                    "For each record, casaGeoRoutes uses the HERE platform to calculate and display the route on the map. "
+                    "Step-by-step route instructions are available on request. "
+                    "Coordinates in other coordinate reference systems are transformed to WGS 84 before processing."
+                )
+            case self.Mode.LINESEGMENT:
+                return self.__tr(
+                    "Select the start and destination on the QGIS map using the three-dot buttons (…), "
+                    "or select a line layer containing straight-line connections. "
+                    "For each line, casaGeoRoutes reads the start and end points directly from the geometry. "
+                    "It uses the HERE platform to calculate a route between the two points. "
+                    "Coordinates in other coordinate reference systems are transformed to WGS 84 before processing."
                 )
 
     @override

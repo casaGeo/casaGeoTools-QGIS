@@ -88,9 +88,9 @@ class CasaGeoToolsPoiAlgorithm(CasaGeoToolsProcessingAlgorithm):
     def displayName(self) -> str:
         match self.Mode(self.mode):
             case self.Mode.SINGLE:
-                return self.__tr("POI", "Algorithm")
+                return self.__tr("casaGeoPOI (Single Mode)", "Algorithm")
             case self.Mode.BATCH:
-                return self.__tr("POI (batch)", "Algorithm")
+                return self.__tr("casaGeoPOI (Batch Mode)", "Algorithm")
 
     @override
     def name(self) -> str:
@@ -99,6 +99,25 @@ class CasaGeoToolsPoiAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 return "poi_single"
             case self.Mode.BATCH:
                 return "poi_batch"
+
+    @override
+    def shortHelpString(self) -> str:
+        match self.Mode(self.mode):
+            case self.Mode.SINGLE:
+                return self.__tr(
+                    "Enter the X and Y coordinates of the search center, "
+                    "or click the three-dot button (…) and select a point on the QGIS map. "
+                    "casaGeoPOI uses the HERE platform to find up to 100 points of interest (POIs) within the specified straight-line distance of that point. "
+                    "Coordinates in other coordinate reference systems are transformed to WGS 84 before processing."
+                )
+            case self.Mode.BATCH:
+                return self.__tr(
+                    "Select a point layer in QGIS. "
+                    "casaGeoPOI uses the HERE platform to search around each point in the layer. "
+                    "Each search returns up to 100 points of interest (POIs) within the specified straight-line distance. "
+                    "If the layer uses a different coordinate reference system, "
+                    "its point coordinates are transformed to WGS 84 before processing."
+                )
 
     @override
     def _initAlgorithm(self, configuration: dict[str | None, Any] | None) -> None:

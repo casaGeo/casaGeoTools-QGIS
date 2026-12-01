@@ -4,239 +4,213 @@
 <context>
     <name>CasaGeoToolsGeocodeAlgorithm</name>
     <message>
-        <location filename="../processing/geocode.py" line="121"/>
-        <source>Geocode</source>
-        <comment>Algorithm</comment>
-        <translation>Geocode</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="123"/>
-        <source>Geocode (batch)</source>
-        <comment>Algorithm</comment>
-        <translation>Geocode (Tabelle)</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="135"/>
+        <location filename="../processing/geocode.py" line="126"/>
         <source>Geocodes addresses.</source>
         <translation>Geocodiert Adressen.</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="165"/>
+        <location filename="../processing/geocode.py" line="178"/>
         <source>Request ID</source>
         <comment>Parameter</comment>
         <translation>Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="175"/>
+        <location filename="../processing/geocode.py" line="188"/>
         <source>Request ID (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="330"/>
+        <location filename="../processing/geocode.py" line="289"/>
         <source>Free-form address</source>
         <comment>Parameter</comment>
         <translation>Adresse in Textform</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="337"/>
+        <location filename="../processing/geocode.py" line="297"/>
         <source>Free-form address (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Adresse in Textform</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="258"/>
+        <location filename="../processing/geocode.py" line="271"/>
         <source>Country</source>
         <comment>Parameter</comment>
         <translation>Land</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="265"/>
+        <location filename="../processing/geocode.py" line="278"/>
         <source>Country (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Land</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="312"/>
-        <source>State</source>
-        <comment>Parameter</comment>
-        <translation>Bundesland</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="319"/>
-        <source>State (field)</source>
-        <comment>Parameter</comment>
-        <translation>Feld für Bundesland</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="294"/>
-        <source>County</source>
-        <comment>Parameter</comment>
-        <translation>Kreis</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="301"/>
-        <source>County (field)</source>
-        <comment>Parameter</comment>
-        <translation>Feld für Kreis</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="240"/>
+        <location filename="../processing/geocode.py" line="253"/>
         <source>City</source>
         <comment>Parameter</comment>
         <translation>Stadt</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="247"/>
+        <location filename="../processing/geocode.py" line="260"/>
         <source>City (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Stadt</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="276"/>
-        <source>District</source>
-        <comment>Parameter</comment>
-        <translation>Stadtteil</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="283"/>
-        <source>District (field)</source>
-        <comment>Parameter</comment>
-        <translation>Feld für Stadtteil</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="186"/>
+        <location filename="../processing/geocode.py" line="199"/>
         <source>Street (and optionally house number)</source>
         <comment>Parameter</comment>
         <translation>Straße, optional mit Hausnummer</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="156"/>
+        <location filename="../processing/geocode.py" line="169"/>
         <source>Input layer</source>
         <comment>Input Layer</comment>
         <translation>Eingabe-Layer</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="193"/>
+        <location filename="../processing/geocode.py" line="112"/>
+        <source>casaGeoCoder (Single Address)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/geocode.py" line="114"/>
+        <source>casaGeoCoder (Batch Mode)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/geocode.py" line="133"/>
+        <source>Enter the address components directly in the parameter window. casaGeoCoder uses the HERE platform’s geocoding service to locate the address on the map. A unique exact match yields one result. If the address is ambiguous or no match is available at the requested level of detail, casaGeoCoder returns possible matches ranked by relevance.</source>
+        <translation>Geben Sie die Adressbestandteile direkt im Parameterfenster ein. Der casaGeoCoder verwendet den Geokodierungsdienst der HERE-Plattform, um die Adresse auf der Karte zu verorten. Bei einer eindeutigen, exakten Übereinstimmung erhalten Sie einen Treffer. Ist die Adresse mehrdeutig oder in der gewünschten Detailstufe nicht auffindbar, gibt der casaGeoCoder mögliche Treffer nach Relevanz sortiert aus.</translation>
+    </message>
+    <message>
+        <location filename="../processing/geocode.py" line="141"/>
+        <source>Select an address list and assign the fields for the individual address components. If the components are unavailable in separate fields, you can use a single address field as a fallback. casaGeoCoder uses the HERE platform’s geocoding service to locate each address on the map. For each address, a unique exact match yields one result. If an address is ambiguous or no match is available at the requested level of detail, casaGeoCoder returns possible matches ranked by relevance.</source>
+        <translation>Wählen Sie eine Adressliste aus und ordnen Sie die Felder für die einzelnen Adressbestandteile zu. Liegen die Bestandteile nicht in separaten Feldern vor, können Sie ersatzweise ein gemeinsames Adressfeld verwenden. Der casaGeoCoder verwendet den Geokodierungsdienst der HERE-Plattform, um jede Adresse auf der Karte zu verorten. Für jede Adresse mit einer eindeutigen, exakten Übereinstimmung erhalten Sie einen Treffer. Ist eine Adresse mehrdeutig oder in der gewünschten Detailstufe nicht auffindbar, gibt der casaGeoCoder mögliche Treffer nach Relevanz sortiert aus.</translation>
+    </message>
+    <message>
+        <location filename="../processing/geocode.py" line="206"/>
         <source>Street (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Straße, optional mit Hausnummer</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="204"/>
+        <location filename="../processing/geocode.py" line="217"/>
         <source>House number</source>
         <comment>Parameter</comment>
         <translation>Hausnummer</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="211"/>
+        <location filename="../processing/geocode.py" line="224"/>
         <source>House number (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Hausnummer</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="222"/>
+        <location filename="../processing/geocode.py" line="235"/>
         <source>Postal code</source>
         <comment>Parameter</comment>
         <translation>Postleitzahl</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="229"/>
+        <location filename="../processing/geocode.py" line="242"/>
         <source>Postal code (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Postleitzahl</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="348"/>
+        <location filename="../processing/geocode.py" line="308"/>
         <source>Search center coordinates</source>
         <comment>Parameter</comment>
         <translation>Koordinaten des Suchzentrums</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="355"/>
+        <location filename="../processing/geocode.py" line="315"/>
         <source>Use geometry centroid as search center</source>
         <comment>Parameter</comment>
         <translation>Zentroid der Datensatz-Geometrie als Suchzentrum verwenden</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="364"/>
+        <location filename="../processing/geocode.py" line="324"/>
         <source>Limit</source>
         <comment>Parameter</comment>
         <translation>Ergebnislimit</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="385"/>
+        <location filename="../processing/geocode.py" line="345"/>
         <source>Search countries (separated by commas)</source>
         <comment>Parameter</comment>
         <translation>Suche nur in diesen Ländern, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="403"/>
+        <location filename="../processing/geocode.py" line="363"/>
         <source>Address names mode</source>
         <comment>Parameter</comment>
         <translation>Adressnamensmodus</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="422"/>
+        <location filename="../processing/geocode.py" line="382"/>
         <source>Postal code mode</source>
         <comment>Parameter</comment>
         <translation>Postleitzahlmodus</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="441"/>
+        <location filename="../processing/geocode.py" line="401"/>
         <source>Include address details</source>
         <comment>Parameter</comment>
         <translation>Adressdetails hinzufügen</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="449"/>
+        <location filename="../processing/geocode.py" line="409"/>
         <source>Include match quality</source>
         <comment>Parameter</comment>
         <translation>Match-Genauigkeit hinzufügen</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="374"/>
+        <location filename="../processing/geocode.py" line="334"/>
         <source>Limit (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="392"/>
+        <location filename="../processing/geocode.py" line="352"/>
         <source>Search countries (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für die Suche nur in diesen Ländern, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="411"/>
+        <location filename="../processing/geocode.py" line="371"/>
         <source>Address names mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Adressnamensmodus</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="430"/>
+        <location filename="../processing/geocode.py" line="390"/>
         <source>Postal code mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Postleitzahlmodus</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="457"/>
+        <location filename="../processing/geocode.py" line="417"/>
         <source>Locations</source>
         <comment>Output Layer</comment>
         <translation>Orte</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="465"/>
+        <location filename="../processing/geocode.py" line="425"/>
         <source>Navigation points</source>
         <comment>Output Layer</comment>
         <translation>Navigationspunkte</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="582"/>
+        <location filename="../processing/geocode.py" line="536"/>
         <source>At least one input field must be specified</source>
         <translation>Mindestens ein Eingabefeld muss Daten enthalten</translation>
     </message>
     <message>
-        <location filename="../processing/geocode.py" line="692"/>
+        <location filename="../processing/geocode.py" line="637"/>
         <source>Geocoding addresses</source>
         <translation>Geocodiere Adressen</translation>
     </message>
@@ -244,163 +218,178 @@
 <context>
     <name>CasaGeoToolsIsolineAlgorithm</name>
     <message>
-        <location filename="../processing/isoline.py" line="102"/>
-        <source>Isoline</source>
-        <comment>Algorithm</comment>
-        <translation>Isoline</translation>
-    </message>
-    <message>
-        <location filename="../processing/isoline.py" line="104"/>
-        <source>Isoline (batch)</source>
-        <comment>Algorithm</comment>
-        <translation>Isoline (Tabelle)</translation>
-    </message>
-    <message>
-        <location filename="../processing/isoline.py" line="116"/>
+        <location filename="../processing/isoline.py" line="120"/>
         <source>Calculates isolines around locations.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="159"/>
+        <location filename="../processing/isoline.py" line="174"/>
         <source>Request ID</source>
         <comment>Parameter</comment>
         <translation>Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="121"/>
-        <source>Calculates isolines around locations.
-The input points will be converted into EPSG:4326 and the resulting isolines are EPSG:4326 polygons. There may be multiple output polygons for a single input point.
-</source>
-        <translation type="unfinished"></translation>
+        <location filename="../processing/isoline.py" line="106"/>
+        <source>casaGeoIsolines (Single Mode)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="150"/>
+        <location filename="../processing/isoline.py" line="108"/>
+        <source>casaGeoIsolines (Batch Mode)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/isoline.py" line="127"/>
+        <source>Enter the X and Y coordinates of a starting point, or click the three-dot button (…) and select the point on the QGIS map. casaGeoIsolines uses the HERE platform to calculate the area you can reach by car within a specified driving time or distance. Coordinates in other reference systems are transformed to WGS 84 before processing.</source>
+        <translation>Geben Sie die X- und Y-Koordinaten eines Startpunkts ein oder klicken Sie auf die Schaltfläche mit den drei Punkten (…), um den Startpunkt direkt auf der QGIS-Karte auszuwählen. casaGeoIsolines berechnet mithilfe der HERE-Plattform das Gebiet, das Sie mit dem Auto innerhalb einer vorgegebenen Fahrzeit oder Fahrstrecke erreichen können. Koordinaten aus anderen Koordinatenreferenzsystemen werden vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/isoline.py" line="134"/>
+        <source>Select a point layer in QGIS. For each point in the layer, casaGeoIsolines uses the HERE platform to calculate the area reachable by car within a specified driving time or distance. If the layer uses a different coordinate reference system, its point coordinates are transformed to WGS 84 before processing.</source>
+        <translation>Wählen Sie in QGIS einen Punktlayer aus. Für jeden Punkt im Layer berechnet casaGeoIsolines mithilfe der HERE-Plattform das Gebiet, das mit dem Auto innerhalb einer vorgegebenen Fahrzeit oder Fahrstrecke erreichbar ist. Verwendet der Layer ein anderes Koordinatenreferenzsystem, werden die Punktkoordinaten vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/isoline.py" line="165"/>
         <source>Input layer</source>
         <comment>Input Layer</comment>
         <translation>Eingabe-Layer</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="169"/>
+        <location filename="../processing/isoline.py" line="184"/>
         <source>Request ID (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="180"/>
+        <location filename="../processing/isoline.py" line="195"/>
         <source>Location coordinates</source>
         <comment>Parameter</comment>
         <translation>Koordinaten des Zentralpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="189"/>
+        <location filename="../processing/isoline.py" line="204"/>
         <source>Ranges (separated by semicolons)</source>
         <comment>Parameter</comment>
-        <translation type="unfinished"></translation>
+        <translation>Reichweiten, semikolongetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="195"/>
+        <location filename="../processing/isoline.py" line="210"/>
         <source>Ranges (field)</source>
         <comment>Parameter</comment>
-        <translation type="unfinished"></translation>
+        <translation>Feld für Reichweiten</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="206"/>
+        <location filename="../processing/isoline.py" line="221"/>
         <source>Ranges unit</source>
         <comment>Parameter</comment>
-        <translation type="unfinished"></translation>
+        <translation>Reichweiten-Einheit</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="214"/>
+        <location filename="../processing/isoline.py" line="229"/>
         <source>Ranges unit (field)</source>
         <comment>Parameter</comment>
-        <translation type="unfinished"></translation>
+        <translation>Feld für Reichweiten-Einheit</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="225"/>
+        <location filename="../processing/isoline.py" line="240"/>
         <source>Transport mode</source>
         <comment>Parameter</comment>
         <translation>Transportmodus</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="233"/>
+        <location filename="../processing/isoline.py" line="248"/>
         <source>Transport mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Transportmodus</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="244"/>
+        <location filename="../processing/isoline.py" line="259"/>
         <source>Routing mode</source>
         <comment>Parameter</comment>
         <translation>Routingmodus</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="252"/>
+        <location filename="../processing/isoline.py" line="267"/>
         <source>Routing mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Routingmodus</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="263"/>
+        <location filename="../processing/isoline.py" line="278"/>
         <source>Direction</source>
         <comment>Parameter</comment>
         <translation>Richtung</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="271"/>
+        <location filename="../processing/isoline.py" line="286"/>
         <source>Direction (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Richtung</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="282"/>
+        <location filename="../processing/isoline.py" line="297"/>
         <source>Time of departure/arrival</source>
         <comment>Parameter</comment>
         <translation>Abfahrtszeit/Ankunftszeit</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="289"/>
+        <location filename="../processing/isoline.py" line="304"/>
         <source>Time of departure/arrival (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Abfahrtszeit/Ankunftszeit</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="300"/>
+        <location filename="../processing/isoline.py" line="315"/>
+        <source>Traffic</source>
+        <comment>Parameter</comment>
+        <translation>Verkehr</translation>
+    </message>
+    <message>
+        <location filename="../processing/isoline.py" line="322"/>
+        <source>Traffic (field)</source>
+        <comment>Parameter</comment>
+        <translation>Feld für Verkehr</translation>
+    </message>
+    <message>
+        <location filename="../processing/isoline.py" line="333"/>
         <source>Avoid features</source>
         <comment>Parameter</comment>
         <translation>Features zum Vermeiden</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="309"/>
+        <location filename="../processing/isoline.py" line="342"/>
         <source>Avoid features (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Features zum Vermeiden</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="320"/>
+        <location filename="../processing/isoline.py" line="353"/>
         <source>Exclude countries (separated by commas)</source>
         <comment>Parameter</comment>
         <translation>Länder zum Ausschließen, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="327"/>
+        <location filename="../processing/isoline.py" line="360"/>
         <source>Exclude countries (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Länder zum Ausschließen, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="338"/>
+        <location filename="../processing/isoline.py" line="371"/>
         <source>Isolines</source>
         <comment>Output Layer</comment>
         <translation>Isochronen</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="346"/>
+        <location filename="../processing/isoline.py" line="379"/>
         <source>Navigation points</source>
         <comment>Output Layer</comment>
         <translation>Navigationspunkte</translation>
     </message>
     <message>
-        <location filename="../processing/isoline.py" line="486"/>
+        <location filename="../processing/isoline.py" line="521"/>
         <source>Calculating isolines</source>
         <translation>Berechne Isochronen</translation>
     </message>
@@ -522,109 +511,119 @@ The input points will be converted into EPSG:4326 and the resulting isolines are
 <context>
     <name>CasaGeoToolsPoiAlgorithm</name>
     <message>
-        <location filename="../processing/poi.py" line="131"/>
+        <location filename="../processing/poi.py" line="150"/>
         <source>Request ID</source>
         <comment>Parameter</comment>
         <translation>Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="170"/>
+        <location filename="../processing/poi.py" line="189"/>
         <source>Limit (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="188"/>
+        <location filename="../processing/poi.py" line="207"/>
         <source>Search countries (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für die Suche nur in diesen Ländern, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="207"/>
+        <location filename="../processing/poi.py" line="226"/>
         <source>Address names mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Adressnamensmodus</translation>
     </message>
     <message>
         <location filename="../processing/poi.py" line="91"/>
-        <source>POI</source>
+        <source>casaGeoPOI (Single Mode)</source>
         <comment>Algorithm</comment>
-        <translation>POI</translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../processing/poi.py" line="93"/>
-        <source>POI (batch)</source>
+        <source>casaGeoPOI (Batch Mode)</source>
         <comment>Algorithm</comment>
-        <translation>POI (Tabelle)</translation>
+        <translation></translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="122"/>
+        <location filename="../processing/poi.py" line="108"/>
+        <source>Enter the X and Y coordinates of the search center, or click the three-dot button (…) and select a point on the QGIS map. casaGeoPOI uses the HERE platform to find up to 100 points of interest (POIs) within the specified straight-line distance of that point. Coordinates in other coordinate reference systems are transformed to WGS 84 before processing.</source>
+        <translation>Geben Sie die X- und Y-Koordinaten des Suchmittelpunkts ein oder klicken Sie auf die Schaltfläche mit den drei Punkten (…), um einen Punkt direkt auf der QGIS-Karte auszuwählen. casaGeoPOI sucht mithilfe der HERE-Plattform nach Orten von Interesse (POIs) innerhalb des angegebenen Radius. Maßgeblich ist die Luftlinienentfernung zum Suchmittelpunkt. Die Abfrage liefert bis zu 100 Treffer. Koordinaten aus anderen Koordinatenreferenzsystemen werden vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/poi.py" line="115"/>
+        <source>Select a point layer in QGIS. casaGeoPOI uses the HERE platform to search around each point in the layer. Each search returns up to 100 points of interest (POIs) within the specified straight-line distance. If the layer uses a different coordinate reference system, its point coordinates are transformed to WGS 84 before processing.</source>
+        <translation>Wählen Sie in QGIS einen Punktlayer aus. casaGeoPOI sucht mithilfe der HERE-Plattform für jeden Punkt im Layer nach Orten von Interesse (POIs) innerhalb des angegebenen Radius. Maßgeblich ist die Luftlinienentfernung zum jeweiligen Punkt. Jede Abfrage liefert bis zu 100 Treffer. Verwendet der Layer ein anderes Koordinatenreferenzsystem, werden die Punktkoordinaten vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/poi.py" line="141"/>
         <source>Input layer</source>
         <comment>Input Layer</comment>
         <translation>Eingabe-Layer</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="141"/>
+        <location filename="../processing/poi.py" line="160"/>
         <source>Request ID (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="152"/>
+        <location filename="../processing/poi.py" line="171"/>
         <source>Location coordinates</source>
         <comment>Parameter</comment>
         <translation>Koordinaten des Suchzentrums</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="160"/>
+        <location filename="../processing/poi.py" line="179"/>
         <source>Limit</source>
         <comment>Parameter</comment>
         <translation>Ergebnislimit</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="181"/>
+        <location filename="../processing/poi.py" line="200"/>
         <source>Search countries (separated by commas)</source>
         <comment>Parameter</comment>
         <translation>Suche nur in diesen Ländern, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="199"/>
+        <location filename="../processing/poi.py" line="218"/>
         <source>Address names mode</source>
         <comment>Parameter</comment>
         <translation>Adressnamensmodus</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="218"/>
+        <location filename="../processing/poi.py" line="237"/>
         <source>Postal code mode</source>
         <comment>Parameter</comment>
         <translation>Postleitzahlmodus</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="226"/>
+        <location filename="../processing/poi.py" line="245"/>
         <source>Postal code mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Postleitzahlmodus</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="237"/>
+        <location filename="../processing/poi.py" line="256"/>
         <source>Include address details</source>
         <comment>Parameter</comment>
         <translation>Adressdetails hinzufügen</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="245"/>
+        <location filename="../processing/poi.py" line="264"/>
         <source>Locations</source>
         <comment>Output Layer</comment>
         <translation>Orte</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="253"/>
+        <location filename="../processing/poi.py" line="272"/>
         <source>Navigation points</source>
         <comment>Output Layer</comment>
         <translation>Navigationspunkte</translation>
     </message>
     <message>
-        <location filename="../processing/poi.py" line="390"/>
+        <location filename="../processing/poi.py" line="409"/>
         <source>Searching for POIs</source>
         <translation>Suche nach POIs</translation>
     </message>
@@ -729,199 +728,226 @@ The input points will be converted into EPSG:4326 and the resulting isolines are
 <context>
     <name>CasaGeoToolsRoutesAlgorithm</name>
     <message>
-        <location filename="../processing/routes.py" line="109"/>
-        <source>Routes</source>
-        <comment>Algorithm</comment>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="../processing/routes.py" line="111"/>
-        <source>Routes (batch)</source>
-        <comment>Algorithm</comment>
-        <translation>Routes (Tabelle)</translation>
-    </message>
-    <message>
-        <location filename="../processing/routes.py" line="113"/>
-        <source>Routes (line segment)</source>
-        <comment>Algorithm</comment>
-        <translation>Routes (Tabelle mit Liniensegmenten)</translation>
-    </message>
-    <message>
-        <location filename="../processing/routes.py" line="129"/>
+        <location filename="../processing/routes.py" line="133"/>
         <source>Calculate routes between two locations.</source>
         <translation>Berechnet Routen zwischen zwei Orten.</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="132"/>
+        <location filename="../processing/routes.py" line="136"/>
         <source>Calculate routes between pairs of locations where the origin and destination are specified as numeric coordinates.</source>
         <translation>Berechnet Routen zwischen Ortspaaren in Form numerischer Koordinaten.</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="136"/>
+        <location filename="../processing/routes.py" line="140"/>
         <source>Calculate routes between pairs of locations where the origin and destination are specified as a line segment.</source>
         <translation>Berechnet Routen zwischen Ortspaaren in Form von Liniensegmenten.</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="160"/>
+        <location filename="../processing/routes.py" line="190"/>
         <source>Layer of origin and destination coordinates</source>
         <translation>Layer mit Start- und Zielkoordinaten</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="168"/>
+        <location filename="../processing/routes.py" line="198"/>
         <source>Layer of line segments defining origin and destination</source>
         <translation>Layer mit Liniensegmenten</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="177"/>
+        <location filename="../processing/routes.py" line="207"/>
         <source>Request ID</source>
         <comment>Parameter</comment>
         <translation>Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="187"/>
+        <location filename="../processing/routes.py" line="217"/>
         <source>Request ID field</source>
         <comment>Parameter</comment>
         <translation>Feld für Verarbeitungs-ID</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="205"/>
+        <location filename="../processing/routes.py" line="235"/>
         <source>Origin longitude field</source>
         <comment>Parameter</comment>
         <translation>Feld für den Längengrad des Startpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="214"/>
+        <location filename="../processing/routes.py" line="244"/>
         <source>Origin latitude field</source>
         <comment>Parameter</comment>
         <translation>Feld für den Breitengrad des Startpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="198"/>
+        <location filename="../processing/routes.py" line="228"/>
         <source>Origin coordinates</source>
         <comment>Parameter</comment>
         <translation>Koordinaten des Startpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="224"/>
+        <location filename="../processing/routes.py" line="113"/>
+        <source>casaGeoRoutes (Single Mode)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="115"/>
+        <source>casaGeoRoutes (Batch Mode)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="117"/>
+        <source>casaGeoRoutes (Straight-Line Distance)</source>
+        <comment>Algorithm</comment>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="148"/>
+        <source>Click the three-dot button (…) next to each input to select the start and destination on the QGIS map. casaGeoRoutes uses the HERE platform to calculate and display the route on the map. Step-by-step route instructions are available on request. Coordinates in other coordinate reference systems are transformed to WGS 84 before processing.</source>
+        <translation>Klicken Sie neben dem jeweiligen Eingabefeld auf die Schaltfläche mit den drei Punkten (…), um Start- und Zielpunkt auf der QGIS-Karte auszuwählen. casaGeoRoutes berechnet die Route mithilfe der HERE-Plattform und zeigt sie auf der Karte an. Auf Wunsch erhalten Sie detaillierte Routenanweisungen. Koordinaten aus anderen Koordinatenreferenzsystemen werden vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="155"/>
+        <source>Select a QGIS layer containing the X and Y coordinates of the start and destination for each route. For each record, casaGeoRoutes uses the HERE platform to calculate and display the route on the map. Step-by-step route instructions are available on request. Coordinates in other coordinate reference systems are transformed to WGS 84 before processing.</source>
+        <translation>Wählen Sie einen QGIS-Layer aus, der für jede Route die X- und Y-Koordinaten von Start- und Zielpunkt enthält. Für jeden Datensatz berechnet casaGeoRoutes die Route mithilfe der HERE-Plattform und zeigt sie auf der Karte an. Auf Wunsch erhalten Sie detaillierte Routenanweisungen. Koordinaten aus anderen Koordinatenreferenzsystemen werden vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="162"/>
+        <source>Select the start and destination on the QGIS map using the three-dot buttons (…), or select a line layer containing straight-line connections. For each line, casaGeoRoutes reads the start and end points directly from the geometry. It uses the HERE platform to calculate a route between the two points. Coordinates in other coordinate reference systems are transformed to WGS 84 before processing.</source>
+        <translation>Wählen Sie Start- und Zielpunkt über die Schaltflächen mit den drei Punkten (…) auf der QGIS-Karte aus oder wählen Sie einen Linienlayer mit Luftlinien. Bei der Layer-Auswahl übernimmt casaGeoRoutes den Start- und den Endpunkt direkt aus der jeweiligen Liniengeometrie. Mithilfe der HERE-Plattform berechnet casaGeoRoutes die Route zwischen den beiden Punkten. Koordinaten aus anderen Koordinatenreferenzsystemen werden vor der Verarbeitung nach WGS 84 transformiert.</translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="254"/>
         <source>Destination coordinates</source>
         <comment>Parameter</comment>
         <translation>Koordinaten des Zielpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="231"/>
+        <location filename="../processing/routes.py" line="261"/>
         <source>Destination longitude field</source>
         <comment>Parameter</comment>
         <translation>Feld für den Längengrad des Zielpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="240"/>
+        <location filename="../processing/routes.py" line="270"/>
         <source>Destination latitude field</source>
         <comment>Parameter</comment>
         <translation>Feld für den Breitengrad des Zielpunktes</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="250"/>
+        <location filename="../processing/routes.py" line="280"/>
         <source>Number of alternative routes</source>
         <comment>Parameter</comment>
         <translation>Anzahl an Alternativrouten</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="260"/>
+        <location filename="../processing/routes.py" line="290"/>
         <source>Number of alternative routes (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Anzahl an Alternativrouten</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="271"/>
+        <location filename="../processing/routes.py" line="301"/>
         <source>Transport mode</source>
         <comment>Parameter</comment>
         <translation>Transportmodus</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="279"/>
+        <location filename="../processing/routes.py" line="309"/>
         <source>Transport mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Transportmodus</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="290"/>
+        <location filename="../processing/routes.py" line="320"/>
         <source>Routing mode</source>
         <comment>Parameter</comment>
         <translation>Routingmodus</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="298"/>
+        <location filename="../processing/routes.py" line="328"/>
         <source>Routing mode (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Routingmodus</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="309"/>
+        <location filename="../processing/routes.py" line="339"/>
         <source>Departure time</source>
         <comment>Parameter</comment>
         <translation>Ab­fahrts­zeit</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="316"/>
+        <location filename="../processing/routes.py" line="346"/>
         <source>Departure time (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Ab­fahrts­zeit</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="327"/>
+        <location filename="../processing/routes.py" line="357"/>
         <source>Arrival time</source>
         <comment>Parameter</comment>
         <translation>Ankunftszeit</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="334"/>
+        <location filename="../processing/routes.py" line="364"/>
         <source>Arrival time (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Ankunftszeit</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="345"/>
+        <location filename="../processing/routes.py" line="375"/>
+        <source>Traffic</source>
+        <comment>Parameter</comment>
+        <translation>Verkehr</translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="382"/>
+        <source>Traffic (field)</source>
+        <comment>Parameter</comment>
+        <translation>Feld für Verkehr</translation>
+    </message>
+    <message>
+        <location filename="../processing/routes.py" line="393"/>
         <source>Avoid features</source>
         <comment>Parameter</comment>
         <translation>Features zum Vermeiden</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="354"/>
+        <location filename="../processing/routes.py" line="402"/>
         <source>Avoid features (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Features zum Vermeiden</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="365"/>
+        <location filename="../processing/routes.py" line="413"/>
         <source>Exclude countries (separated by commas)</source>
         <comment>Parameter</comment>
         <translation>Länder zum Ausschließen, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="372"/>
+        <location filename="../processing/routes.py" line="420"/>
         <source>Exclude countries (field)</source>
         <comment>Parameter</comment>
         <translation>Feld für Länder zum Ausschließen, kommagetrennt</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="383"/>
+        <location filename="../processing/routes.py" line="431"/>
         <source>Routes</source>
         <comment>Output Layer</comment>
         <translation>Routen</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="391"/>
+        <location filename="../processing/routes.py" line="439"/>
         <source>Navigation points</source>
         <comment>Output Layer</comment>
         <translation>Navigationspunkte</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="554"/>
+        <location filename="../processing/routes.py" line="605"/>
         <source>Invalid geometry on feature {featureid}: {error}</source>
         <translation>Fehlerhafte Geometrie in Datensatz {featureid}: {error}</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="602"/>
+        <location filename="../processing/routes.py" line="656"/>
         <source>Calculating routes</source>
         <translation>Berechne Routen</translation>
     </message>
@@ -929,38 +955,38 @@ The input points will be converted into EPSG:4326 and the resulting isolines are
 <context>
     <name>CasaGeoToolsRoutesViaAlgorithm</name>
     <message>
-        <location filename="../processing/routes.py" line="729"/>
+        <location filename="../processing/routes.py" line="784"/>
         <source>Routes Via</source>
         <comment>Algorithm</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="737"/>
+        <location filename="../processing/routes.py" line="792"/>
         <source>Calculate routes passing through a list of points.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="744"/>
+        <location filename="../processing/routes.py" line="799"/>
         <source>Input layer</source>
         <translation>Eingabe-Layer</translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="752"/>
+        <location filename="../processing/routes.py" line="807"/>
         <source>Sequence expression</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="760"/>
+        <location filename="../processing/routes.py" line="815"/>
         <source>Calculated routes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="795"/>
+        <location filename="../processing/routes.py" line="850"/>
         <source>The input layer contains intermediate waypoints. Routing with intermediate waypoints is not implemented yet and these waypoints will be ignored.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../processing/routes.py" line="804"/>
+        <location filename="../processing/routes.py" line="859"/>
         <source>Calculating routes</source>
         <translation type="unfinished">Berechne Routen</translation>
     </message>
