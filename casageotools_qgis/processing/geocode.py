@@ -72,17 +72,8 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
     COUNTRY = "COUNTRY"
     COUNTRY_FIELD = "COUNTRY_FIELD"
 
-    STATE = "STATE"
-    STATE_FIELD = "STATE_FIELD"
-
-    COUNTY = "COUNTY"
-    COUNTY_FIELD = "COUNTY_FIELD"
-
     CITY = "CITY"
     CITY_FIELD = "CITY_FIELD"
-
-    DISTRICT = "DISTRICT"
-    DISTRICT_FIELD = "DISTRICT_FIELD"
 
     STREET = "STREET"
     STREET_FIELD = "STREET_FIELD"
@@ -263,60 +254,6 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
             QgsProcessingParameterField(
                 self.COUNTRY_FIELD,
                 self.__tr("Country (field)", "Parameter"),
-                parentLayerParameterName=self.INPUT_LAYER,
-                type=Qgis.ProcessingFieldParameterDataType.String,
-                optional=True,
-            ),
-            modes={self.Mode.BATCH},
-        )
-
-        self._addParameter(
-            QgsProcessingParameterString(
-                self.DISTRICT,
-                self.__tr("District", "Parameter"),
-                optional=True,
-            )
-        )
-        self._addParameter(
-            QgsProcessingParameterField(
-                self.DISTRICT_FIELD,
-                self.__tr("District (field)", "Parameter"),
-                parentLayerParameterName=self.INPUT_LAYER,
-                type=Qgis.ProcessingFieldParameterDataType.String,
-                optional=True,
-            ),
-            modes={self.Mode.BATCH},
-        )
-
-        self._addParameter(
-            QgsProcessingParameterString(
-                self.COUNTY,
-                self.__tr("County", "Parameter"),
-                optional=True,
-            )
-        )
-        self._addParameter(
-            QgsProcessingParameterField(
-                self.COUNTY_FIELD,
-                self.__tr("County (field)", "Parameter"),
-                parentLayerParameterName=self.INPUT_LAYER,
-                type=Qgis.ProcessingFieldParameterDataType.String,
-                optional=True,
-            ),
-            modes={self.Mode.BATCH},
-        )
-
-        self._addParameter(
-            QgsProcessingParameterString(
-                self.STATE,
-                self.__tr("State", "Parameter"),
-                optional=True,
-            )
-        )
-        self._addParameter(
-            QgsProcessingParameterField(
-                self.STATE_FIELD,
-                self.__tr("State (field)", "Parameter"),
                 parentLayerParameterName=self.INPUT_LAYER,
                 type=Qgis.ProcessingFieldParameterDataType.String,
                 optional=True,
@@ -564,14 +501,8 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 self.ADDRESS_FIELD,
                 self.COUNTRY,
                 self.COUNTRY_FIELD,
-                self.STATE,
-                self.STATE_FIELD,
-                self.COUNTY,
-                self.COUNTY_FIELD,
                 self.CITY,
                 self.CITY_FIELD,
-                self.DISTRICT,
-                self.DISTRICT_FIELD,
                 self.STREET,
                 self.STREET_FIELD,
                 self.HOUSENUMBER,
@@ -627,10 +558,7 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
             request_id_field := getString(self.REQUEST_ID_FIELD),
             address_field := getString(self.ADDRESS_FIELD),
             country_field := getString(self.COUNTRY_FIELD),
-            state_field := getString(self.STATE_FIELD),
-            county_field := getString(self.COUNTY_FIELD),
             city_field := getString(self.CITY_FIELD),
-            district_field := getString(self.DISTRICT_FIELD),
             street_field := getString(self.STREET_FIELD),
             housenumber_field := getString(self.HOUSENUMBER_FIELD),
             postalcode_field := getString(self.POSTALCODE_FIELD),
@@ -663,14 +591,8 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 row["address"] = feature[f]
             if f := country_field:
                 row["country"] = feature[f]
-            if f := state_field:
-                row["state"] = feature[f]
-            if f := county_field:
-                row["county"] = feature[f]
             if f := city_field:
                 row["city"] = feature[f]
-            if f := district_field:
-                row["district"] = feature[f]
             if f := street_field:
                 row["street"] = feature[f]
             if f := housenumber_field:
@@ -724,10 +646,7 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
         defaults = {
             "address": getString(self.ADDRESS) or None,
             "country": getString(self.COUNTRY) or None,
-            "state": getString(self.STATE) or None,
-            "county": getString(self.COUNTY) or None,
             "city": getString(self.CITY) or None,
-            "district": getString(self.DISTRICT) or None,
             "street": getString(self.STREET) or None,
             "housenumber": getString(self.HOUSENUMBER) or None,
             "postalcode": getString(self.POSTALCODE) or None,
