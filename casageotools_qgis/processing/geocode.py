@@ -252,12 +252,11 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
             modes={self.Mode.BATCH},
         )
 
-        # TODO: Require at least one of these in batch-mode.
         self._addParameter(
             QgsProcessingParameterString(
                 self.COUNTRY,
                 self.__tr("Country", "Parameter"),
-                optional=(self.mode == self.Mode.BATCH),
+                optional=False,
             )
         )
         self._addParameter(
@@ -331,7 +330,6 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 self.__tr("Free-form address", "Parameter"),
                 optional=True,
             ),
-            # TODO: Should this be enabled in batch-mode or not at all?
             modes={self.Mode.BATCH},
         )
         self._addParameter(
