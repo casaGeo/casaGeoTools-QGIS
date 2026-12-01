@@ -27,6 +27,7 @@ from qgis.core import (
     QgsProcessingContext,
     QgsProcessingException,  # pyright: ignore[reportAttributeAccessIssue]
     QgsProcessingFeedback,
+    QgsProcessingParameterBoolean,
     QgsProcessingParameterDateTime,
     QgsProcessingParameterEnum,
     QgsProcessingParameterFeatureSink,
@@ -85,6 +86,9 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
 
     DATETIME = "DATETIME"
     DATETIME_FIELD = "DATETIME_FIELD"
+
+    TRAFFIC = "TRAFFIC"
+    TRAFFIC_FIELD = "TRAFFIC_FIELD"
 
     AVOID_FEATURES = "AVOID_FEATURES"
     AVOID_FEATURES_FIELD = "AVOID_FEATURES_FIELD"
@@ -295,6 +299,24 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
         )
 
         self._addParameter(
+            QgsProcessingParameterBoolean(
+                self.TRAFFIC,
+                self.__tr("Traffic", "Parameter"),
+                defaultValue=False,
+            )
+        )
+        self._addParameter(
+            QgsProcessingParameterField(
+                self.TRAFFIC_FIELD,
+                self.__tr("Traffic (field)", "Parameter"),
+                parentLayerParameterName=self.INPUT_LAYER,
+                type=Qgis.ProcessingFieldParameterDataType.Boolean,
+                optional=True,
+            ),
+            modes={self.Mode.BATCH},
+        )
+
+        self._addParameter(
             QgsProcessingParameterEnum(
                 self.AVOID_FEATURES,
                 self.__tr("Avoid features", "Parameter"),
@@ -447,6 +469,7 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
             routing_mode_field := getString(self.ROUTING_MODE_FIELD),
             direction_field := getString(self.DIRECTION_FIELD),
             datetime_field := getString(self.DATETIME_FIELD),
+            traffic_field := getString(self.TRAFFIC_FIELD),
             avoid_features_field := getString(self.AVOID_FEATURES_FIELD),
             exclude_countries_field := getString(self.EXCLUDE_COUNTRIES_FIELD),
         ]
@@ -473,7 +496,8 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 time = isodatetime(feature[f])
                 row["departure_time"] = time
                 row["arrival_time"] = time
-                row["traffic"] = bool(time)
+            if f := traffic_field:
+                row["traffic"] = feature[f]
             if f := avoid_features_field:
                 row["avoid_features"] = feature[f]
             if f := exclude_countries_field:
@@ -518,6 +542,7 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
         routing_index = self.parameterAsEnum(parameters, self.ROUTING_MODE, context)
         direction_index = self.parameterAsEnum(parameters, self.DIRECTION, context)
         date_and_time = self.parameterAsDateTime(parameters, self.DATETIME, context)
+        traffic_enabled = self.parameterAsBool(parameters, self.TRAFFIC, context)
         avoid_features_indices = self.parameterAsEnums(
             parameters, self.AVOID_FEATURES, context
         )
@@ -533,7 +558,7 @@ class CasaGeoToolsIsolineAlgorithm(CasaGeoToolsProcessingAlgorithm):
             "direction": DIRECTION_TYPES[direction_index],
             "departure_time": isodatetime(date_and_time),
             "arrival_time": isodatetime(date_and_time),
-            "traffic": date_and_time.isValid(),
+            "traffic": traffic_enabled,
             "avoid_features": [AVOIDABLE_FEATURES[i] for i in avoid_features_indices],
             "exclude_countries": exclude_countries,
         }

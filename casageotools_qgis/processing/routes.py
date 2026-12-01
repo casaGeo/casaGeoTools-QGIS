@@ -29,6 +29,7 @@ from qgis.core import (
     QgsProcessingContext,
     QgsProcessingException,  # pyright: ignore[reportAttributeAccessIssue]
     QgsProcessingFeedback,
+    QgsProcessingParameterBoolean,
     QgsProcessingParameterDateTime,
     QgsProcessingParameterEnum,
     QgsProcessingParameterExpression,
@@ -92,6 +93,9 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
 
     ARRIVAL_TIME = "ARRIVAL_TIME"
     ARRIVAL_TIME_FIELD = "ARRIVAL_TIME_FIELD"
+
+    TRAFFIC = "TRAFFIC"
+    TRAFFIC_FIELD = "TRAFFIC_FIELD"
 
     AVOID_FEATURES = "AVOID_FEATURES"
     AVOID_FEATURES_FIELD = "AVOID_FEATURES_FIELD"
@@ -340,6 +344,24 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
         )
 
         self._addParameter(
+            QgsProcessingParameterBoolean(
+                self.TRAFFIC,
+                self.__tr("Traffic", "Parameter"),
+                defaultValue=False,
+            )
+        )
+        self._addParameter(
+            QgsProcessingParameterField(
+                self.TRAFFIC_FIELD,
+                self.__tr("Traffic (field)", "Parameter"),
+                parentLayerParameterName=self.INPUT_LAYER,
+                type=Qgis.ProcessingFieldParameterDataType.Boolean,
+                optional=True,
+            ),
+            modes={self.Mode.BATCH, self.Mode.LINESEGMENT},
+        )
+
+        self._addParameter(
             QgsProcessingParameterEnum(
                 self.AVOID_FEATURES,
                 self.__tr("Avoid features", "Parameter"),
@@ -501,6 +523,7 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
             routing_mode_field := getString(self.ROUTING_MODE_FIELD),
             departure_time_field := getString(self.DEPARTURE_TIME_FIELD),
             arrival_time_field := getString(self.ARRIVAL_TIME_FIELD),
+            traffic_field := getString(self.TRAFFIC_FIELD),
             avoid_features_field := getString(self.AVOID_FEATURES_FIELD),
             exclude_countries_field := getString(self.EXCLUDE_COUNTRIES_FIELD),
         ]
@@ -527,6 +550,8 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 row["departure_time"] = isodatetime(feature[f])
             if f := arrival_time_field:
                 row["arrival_time"] = isodatetime(feature[f])
+            if f := traffic_field:
+                row["traffic"] = feature[f]
             if f := avoid_features_field:
                 row["avoid_features"] = feature[f]
             if f := exclude_countries_field:
@@ -564,6 +589,7 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
             routing_mode_field := getString(self.ROUTING_MODE_FIELD),
             departure_time_field := getString(self.DEPARTURE_TIME_FIELD),
             arrival_time_field := getString(self.ARRIVAL_TIME_FIELD),
+            traffic_field := getString(self.TRAFFIC_FIELD),
             avoid_features_field := getString(self.AVOID_FEATURES_FIELD),
             exclude_countries_field := getString(self.EXCLUDE_COUNTRIES_FIELD),
         ]
@@ -590,6 +616,8 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
                 row["departure_time"] = isodatetime(feature[f])
             if f := arrival_time_field:
                 row["arrival_time"] = isodatetime(feature[f])
+            if f := traffic_field:
+                row["traffic"] = feature[f]
             if f := avoid_features_field:
                 row["avoid_features"] = feature[f]
             if f := exclude_countries_field:
@@ -630,6 +658,7 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
             parameters, self.DEPARTURE_TIME, context
         )
         arrival_time = self.parameterAsDateTime(parameters, self.ARRIVAL_TIME, context)
+        traffic_enabled = self.parameterAsBool(parameters, self.TRAFFIC, context)
         avoid_features_indices = self.parameterAsEnums(
             parameters, self.AVOID_FEATURES, context
         )
@@ -643,7 +672,7 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
             "routing_mode": ROUTING_MODES[routing_index],
             "departure_time": isodatetime(departure_time),
             "arrival_time": isodatetime(arrival_time),
-            "traffic": departure_time.isValid() or arrival_time.isValid(),
+            "traffic": traffic_enabled,
             "avoid_features": [AVOIDABLE_FEATURES[i] for i in avoid_features_indices],
             "exclude_countries": exclude_countries,
         }
