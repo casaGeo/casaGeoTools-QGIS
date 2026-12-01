@@ -67,7 +67,6 @@ build() {
 	build-metadata
 	build-translations
 	build-forms-and-resources
-	build-help
 }
 
 deploy() {
@@ -139,7 +138,6 @@ clean() {
 		"$PLUGINDIR/i18n"/*.qm        \
 		"$PLUGINDIR/ui"/[!_]*.py      \
 		# EOA
-	sphinx-make clean
 }
 
 ################
@@ -185,16 +183,6 @@ build-forms-and-resources() {
 	sed -i -E 's/^from Py(Qt|Side)6/from qgis.PyQt/' -- "$PLUGINDIR/ui"/*.py
 }
 
-build-docs() {
-	sphinx-make html
-	ln -fT -- docs/LICENSE docs/_build/html/LICENSE
-}
-
-build-help() {
-	build-docs
-	ln -sfrT -- docs/_build/html "$PLUGINDIR/help"
-}
-
 build-zip() {
 	local zipname zipfile
 	zipname=$(uv version --output-format=json | jq -er '"\(.package_name)-\(.version)"')
@@ -219,10 +207,6 @@ lupdate() {
 
 lrelease() {
 	lrelease-pro casageotools_qgis.pro "$@"
-}
-
-sphinx-make() {
-	make -C docs SPHINXBUILD='uv run sphinx-build' "$@"
 }
 
 application-data-directory() {
