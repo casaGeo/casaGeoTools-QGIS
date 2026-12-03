@@ -295,6 +295,7 @@ class CasaGeoToolsPlugin:
                 title=info_title,
                 text=info_text,
                 level=info_level,
+                duration=0,
             )
 
         def onFinish(*, successful: bool):
