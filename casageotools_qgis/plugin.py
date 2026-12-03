@@ -263,14 +263,11 @@ class CasaGeoToolsPlugin:
 
         return client
 
-    def helpFile(self, path: str = "index.html") -> str:
-        return os.path.join(self.help_directory, path)
-
     def helpUrl(self, path: str = "index.html", fragment: str | None = None) -> QUrl:
         # TODO: Change this to https://docs.casageo.de/casageotools-qgis/
-        url = QUrl.fromLocalFile(self.helpFile(path))
-        url.setFragment(fragment)
-        return url
+        return QUrl(
+            self.__tr("https://www.casageo.de/en/here-connector-for-python.html")
+        )
 
     def requirementsFile(self) -> str:
         return os.path.join(self.directory, "requirements.txt")

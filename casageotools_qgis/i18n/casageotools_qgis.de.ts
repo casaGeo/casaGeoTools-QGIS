@@ -397,22 +397,22 @@
 <context>
     <name>CasaGeoToolsOptions</name>
     <message>
-        <location filename="../plugin.py" line="425"/>
+        <location filename="../plugin.py" line="422"/>
         <source>casaGeo API Key</source>
         <translation>casaGeo API-Schlüssel</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="434"/>
+        <location filename="../plugin.py" line="431"/>
         <source>Preferred output language</source>
         <translation>Ausgabesprache</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="442"/>
+        <location filename="../plugin.py" line="439"/>
         <source>Preferred unit system</source>
         <translation>Einheitensystem</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="450"/>
+        <location filename="../plugin.py" line="447"/>
         <source>Preferred political view</source>
         <translation>Politische Sicht</translation>
     </message>
@@ -463,47 +463,52 @@
         <translation>casaGeoTools</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="282"/>
+        <location filename="../plugin.py" line="269"/>
+        <source>https://www.casageo.de/en/here-connector-for-python.html</source>
+        <translation>https://www.casageo.de/de/here-connector-for-python.html</translation>
+    </message>
+    <message>
+        <location filename="../plugin.py" line="279"/>
         <source>Install Python dependencies</source>
         <translation>Python-Abhängigkeiten installieren</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="291"/>
+        <location filename="../plugin.py" line="288"/>
         <source>Dependencies for {plugin} are currently being installed. Please wait...</source>
         <translation>Die Python-Abhängigkeiten für {plugin} werden installiert. Bitte warten...</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="319"/>
+        <location filename="../plugin.py" line="316"/>
         <source>Installation Successful</source>
         <translation>Installation erfolgreich</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="321"/>
+        <location filename="../plugin.py" line="318"/>
         <source>Dependencies for {plugin} are now installed. Please restart QGIS for the changes to take effect.</source>
         <translation>Die Python-Abhängigkeiten für {plugin} sind jetzt installiert. Bitte starten sie QGIS neu um die Änderungen anzuwenden.</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="329"/>
+        <location filename="../plugin.py" line="326"/>
         <source>Installation Failed</source>
         <translation>Installation fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="331"/>
+        <location filename="../plugin.py" line="328"/>
         <source>Dependencies for {plugin} could not be installed. Please check the Log Messages panel.</source>
         <translation>Die Python-Abhängigkeiten für {plugin} konnten nicht installiert werden. Bitte überprüfen Sie das Protokoll-Bedienfeld.</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="363"/>
+        <location filename="../plugin.py" line="360"/>
         <source>casaGeoTools Documentation</source>
         <translation>casaGeoTools-Dokumentation</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="365"/>
+        <location filename="../plugin.py" line="362"/>
         <source>Open casaGeoTools plugin documentation in the browser</source>
         <translation>Die casaGeoTools Plugin-Dokumentation im Browser öffnen</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="394"/>
+        <location filename="../plugin.py" line="391"/>
         <source>casaGeoTools Settings</source>
         <translation>casaGeoTools-Einstellungen</translation>
     </message>
@@ -650,77 +655,92 @@
 <context>
     <name>CasaGeoToolsProcessingAlgorithm</name>
     <message>
-        <location filename="../processing/__init__.py" line="169"/>
+        <location filename="../processing/__init__.py" line="161"/>
+        <source>casaGeoTools – HERE Connector for Python</source>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../processing/__init__.py" line="162"/>
+        <source>https://www.casageo.de/en/here-connector-for-python.html</source>
+        <translation>https://www.casageo.de/de/here-connector-for-python.html</translation>
+    </message>
+    <message>
+        <location filename="../processing/__init__.py" line="164"/>
+        <source>HERE Platform</source>
+        <translation>HERE-Plattform</translation>
+    </message>
+    <message>
+        <location filename="../processing/__init__.py" line="185"/>
         <source>Failed to parse version information for the {module} Python module. Please reinstall the module under Plugins &gt; {plugin} &gt; Install Python dependencies.</source>
         <translation>Die Versionsinformationen des Python-Moduls {module} konnten nicht gelesen werden. Bitte reinstallieren Sie das Modul unter „Erweiterungen &gt; {plugin} &gt; Python-Abhängigkeiten installieren“.</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="177"/>
+        <location filename="../processing/__init__.py" line="193"/>
         <source>The {module} library is outdated, please install at least version {version}. You can update the library under Plugins &gt; {plugin} &gt; Install Python dependencies.</source>
         <translation>Die Python-Bibliothek {module} ist veraltet, es wird mindestens Version {version} benötigt. Sie können die Bibliothek aktualisieren, indem Sie auf „Erweiterungen &gt; {plugin} &gt; Python-Abhängigkeiten installieren“ klicken.</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="195"/>
+        <location filename="../processing/__init__.py" line="211"/>
         <source>Please input your API key in the settings. You can access the plugin settings under Settings &gt; Options &gt; {plugin}.</source>
         <translation>Bitte geben Sie in den Einstellungen Ihren API-Key ein. Die Plugin-Einstellungen befinden sich unter „Einstellungen &gt; Optionen &gt; {plugin}“.</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="204"/>
+        <location filename="../processing/__init__.py" line="220"/>
         <source>The {module} Python module is not installed. You can install missing Python modules under Plugins &gt; {plugin} &gt; Install Python dependencies. Restart QGIS afterwards for the changes to take effect.</source>
         <translation>Das Python-Modul {module} ist nicht installiert. Sie können fehlende Module installieren, indem Sie auf „Erweiterungen &gt; {plugin} &gt; Python-Abhängigkeiten installieren“ klicken. Anschließend müssen Sie QGIS neu starten um die Änderungen anzuwenden.</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="211"/>
+        <location filename="../processing/__init__.py" line="227"/>
         <source>The {module} module could not be imported: {err}</source>
         <translation>Das Python-Modul {module} konnte nicht importiert werden: {err}</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="216"/>
+        <location filename="../processing/__init__.py" line="232"/>
         <source>An error occurred while initializing the algorithm: {err}</source>
         <translation>Bei der Initialisierung des Verarbeitungs-Algorithmus ist ein Fehler aufgetreten: {err}</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="267"/>
+        <location filename="../processing/__init__.py" line="283"/>
         <source>No valid features in input layer</source>
         <translation>Im Eingabe-Layer befinden sich keine passenden Datensätze</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="277"/>
+        <location filename="../processing/__init__.py" line="293"/>
         <source>Converting input geometries</source>
         <translation>Konvertiere Eingabegeometrien</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="288"/>
+        <location filename="../processing/__init__.py" line="304"/>
         <source>Calculating results</source>
         <translation>Berechne Ergebnisse</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="300"/>
+        <location filename="../processing/__init__.py" line="316"/>
         <source>Converting results</source>
         <translation>Konvertiere Ergebnisse</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="368"/>
+        <location filename="../processing/__init__.py" line="384"/>
         <source>Unable to construct a coordinate transformation from {sourcecrs} to {destcrs} for parameter {parameter}</source>
         <translation>Es konnte keine Koordinatentransformation von {sourcecrs} zu {destcrs} für den Parameter {parameter} erstellt werden</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="380"/>
+        <location filename="../processing/__init__.py" line="396"/>
         <source>Coordinate transformation failed for parameter {parameter}: {error}</source>
         <translation>Die Koordinatentransformation für den Parameter {parameter} ist fehlgeschlagen: {error}</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="404"/>
+        <location filename="../processing/__init__.py" line="420"/>
         <source>Error ({code}): {message}</source>
         <translation>Fehler ({code}): {message}</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="408"/>
+        <location filename="../processing/__init__.py" line="424"/>
         <source>Error ({code})</source>
         <translation>Fehler ({code})</translation>
     </message>
     <message>
-        <location filename="../processing/__init__.py" line="415"/>
+        <location filename="../processing/__init__.py" line="431"/>
         <source>Reprojection of feature {featid} failed</source>
         <translation>Die Reprojektion des Datensatzes {featid} ist fehlgeschlagen</translation>
     </message>

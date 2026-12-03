@@ -148,6 +148,22 @@ class CasaGeoToolsProcessingAlgorithm(QgsProcessingAlgorithm):
             f"algorithm-{name.replace('_', '-')}",
         ).toString()
 
+    @override  # New in QGIS 4.4.0
+    def externalLinks(self) -> "list[QgsProcessingAlgorithm.ExternalLink]":  # pyright: ignore[reportGeneralTypeIssues, reportAttributeAccessIssue]
+        def L(description: str, url: str) -> QgsProcessingAlgorithm.ExternalLink:  # pyright: ignore[reportAttributeAccessIssue]
+            link = QgsProcessingAlgorithm.ExternalLink()  # pyright: ignore[reportAttributeAccessIssue]
+            link.description = description
+            link.url = url
+            return link
+
+        return [
+            L(
+                self.__tr("casaGeoTools – HERE Connector for Python"),
+                self.__tr("https://www.casageo.de/en/here-connector-for-python.html"),
+            ),
+            L(self.__tr("HERE Platform"), "https://www.here.com/platform"),
+        ]
+
     @override
     def initAlgorithm(self, configuration: dict[str | None, Any] | None = None) -> None:
         import importlib.metadata
