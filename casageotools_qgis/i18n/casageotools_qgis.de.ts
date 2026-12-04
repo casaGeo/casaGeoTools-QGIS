@@ -342,15 +342,15 @@
     </message>
     <message>
         <location filename="../processing/isoline.py" line="315"/>
-        <source>Traffic</source>
+        <source>Traffic enabled</source>
         <comment>Parameter</comment>
-        <translation>Verkehr</translation>
+        <translation>Verkehrsdaten verwenden</translation>
     </message>
     <message>
         <location filename="../processing/isoline.py" line="322"/>
-        <source>Traffic (field)</source>
+        <source>Traffic enabled (field)</source>
         <comment>Parameter</comment>
-        <translation>Feld für Verkehr</translation>
+        <translation>Feld für &quot;Verkehrsdaten verwenden&quot;</translation>
     </message>
     <message>
         <location filename="../processing/isoline.py" line="333"/>
@@ -915,15 +915,15 @@
     </message>
     <message>
         <location filename="../processing/routes.py" line="375"/>
-        <source>Traffic</source>
+        <source>Traffic enabled</source>
         <comment>Parameter</comment>
-        <translation>Verkehr</translation>
+        <translation>Verkehrsdaten verwenden</translation>
     </message>
     <message>
         <location filename="../processing/routes.py" line="382"/>
-        <source>Traffic (field)</source>
+        <source>Traffic enabled (field)</source>
         <comment>Parameter</comment>
-        <translation>Feld für Verkehr</translation>
+        <translation>Feld für &quot;Verkehrsdaten verwenden&quot;</translation>
     </message>
     <message>
         <location filename="../processing/routes.py" line="393"/>

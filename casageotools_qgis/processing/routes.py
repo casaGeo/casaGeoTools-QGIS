@@ -372,14 +372,14 @@ class CasaGeoToolsRoutesAlgorithm(CasaGeoToolsProcessingAlgorithm):
         self._addParameter(
             QgsProcessingParameterBoolean(
                 self.TRAFFIC,
-                self.__tr("Traffic", "Parameter"),
+                self.__tr("Traffic enabled", "Parameter"),
                 defaultValue=False,
             )
         )
         self._addParameter(
             QgsProcessingParameterField(
                 self.TRAFFIC_FIELD,
-                self.__tr("Traffic (field)", "Parameter"),
+                self.__tr("Traffic enabled (field)", "Parameter"),
                 parentLayerParameterName=self.INPUT_LAYER,
                 type=Qgis.ProcessingFieldParameterDataType.Boolean,
                 optional=True,
