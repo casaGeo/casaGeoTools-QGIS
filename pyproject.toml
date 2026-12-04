@@ -26,7 +26,6 @@ Changelog = "https://github.com/casaGeo/casaGeoTools-QGIS/blob/main/CHANGELOG.md
 dev = [
     "basedpyright==1.40.2",
     "ruff==0.15.12",
-    "sphinx==9.1.0",
 ]
 
 [tool.basedpyright]
