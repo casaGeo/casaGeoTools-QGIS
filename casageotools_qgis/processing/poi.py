@@ -176,7 +176,7 @@ class CasaGeoToolsPoiAlgorithm(CasaGeoToolsProcessingAlgorithm):
         self._addParameter(
             QgsProcessingParameterNumber(
                 self.LIMIT,
-                self.__tr("Limit", "Parameter"),
+                self.__tr("Limit of results", "Parameter"),
                 Qgis.ProcessingNumberParameterType.Integer,
                 defaultValue=DEFAULT_POI_LIMIT,
                 minValue=MINIMUM_POI_LIMIT,
@@ -186,7 +186,7 @@ class CasaGeoToolsPoiAlgorithm(CasaGeoToolsProcessingAlgorithm):
         self._addParameter(
             QgsProcessingParameterField(
                 self.LIMIT_FIELD,
-                self.__tr("Limit (field)", "Parameter"),
+                self.__tr("Limit of results (field)", "Parameter"),
                 parentLayerParameterName=self.INPUT_LAYER,
                 type=Qgis.ProcessingFieldParameterDataType.Numeric,
                 optional=True,

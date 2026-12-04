@@ -95,8 +95,8 @@ class CasaGeoToolsTranslations:
             "short": self.__tr("Short", "Routing mode"),
         }
         self.direction_type_map = {
-            "outgoing": self.__tr("Outgoing (From)", "Direction type"),
-            "incoming": self.__tr("Incoming (To)", "Direction type"),
+            "outgoing": self.__tr("From", "Direction type"),
+            "incoming": self.__tr("To", "Direction type"),
         }
         self.avoidable_feature_map = {
             "carShuttleTrain": self.__tr("Car shuttle trains", "Avoidable feature"),

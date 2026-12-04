@@ -134,9 +134,15 @@
     </message>
     <message>
         <location filename="../processing/geocode.py" line="324"/>
-        <source>Limit</source>
+        <source>Limit of results</source>
         <comment>Parameter</comment>
         <translation>Ergebnislimit</translation>
+    </message>
+    <message>
+        <location filename="../processing/geocode.py" line="334"/>
+        <source>Limit of results (field)</source>
+        <comment>Parameter</comment>
+        <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
         <location filename="../processing/geocode.py" line="345"/>
@@ -167,12 +173,6 @@
         <source>Include match quality</source>
         <comment>Parameter</comment>
         <translation>Match-Genauigkeit hinzufügen</translation>
-    </message>
-    <message>
-        <location filename="../processing/geocode.py" line="334"/>
-        <source>Limit (field)</source>
-        <comment>Parameter</comment>
-        <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
         <location filename="../processing/geocode.py" line="352"/>
@@ -397,22 +397,22 @@
 <context>
     <name>CasaGeoToolsOptions</name>
     <message>
-        <location filename="../plugin.py" line="422"/>
+        <location filename="../plugin.py" line="423"/>
         <source>casaGeo API Key</source>
         <translation>casaGeo API-Schlüssel</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="431"/>
+        <location filename="../plugin.py" line="432"/>
         <source>Preferred output language</source>
         <translation>Ausgabesprache</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="439"/>
+        <location filename="../plugin.py" line="440"/>
         <source>Preferred unit system</source>
         <translation>Einheitensystem</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="447"/>
+        <location filename="../plugin.py" line="448"/>
         <source>Preferred political view</source>
         <translation>Politische Sicht</translation>
     </message>
@@ -478,37 +478,37 @@
         <translation>Die Python-Abhängigkeiten für {plugin} werden installiert. Bitte warten...</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="316"/>
+        <location filename="../plugin.py" line="317"/>
         <source>Installation Successful</source>
         <translation>Installation erfolgreich</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="318"/>
+        <location filename="../plugin.py" line="319"/>
         <source>Dependencies for {plugin} are now installed. Please restart QGIS for the changes to take effect.</source>
         <translation>Die Python-Abhängigkeiten für {plugin} sind jetzt installiert. Bitte starten sie QGIS neu um die Änderungen anzuwenden.</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="326"/>
+        <location filename="../plugin.py" line="327"/>
         <source>Installation Failed</source>
         <translation>Installation fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="328"/>
+        <location filename="../plugin.py" line="329"/>
         <source>Dependencies for {plugin} could not be installed. Please check the Log Messages panel.</source>
         <translation>Die Python-Abhängigkeiten für {plugin} konnten nicht installiert werden. Bitte überprüfen Sie das Protokoll-Bedienfeld.</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="360"/>
+        <location filename="../plugin.py" line="361"/>
         <source>casaGeoTools Documentation</source>
         <translation>casaGeoTools-Dokumentation</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="362"/>
+        <location filename="../plugin.py" line="363"/>
         <source>Open casaGeoTools plugin documentation in the browser</source>
         <translation>Die casaGeoTools Plugin-Dokumentation im Browser öffnen</translation>
     </message>
     <message>
-        <location filename="../plugin.py" line="391"/>
+        <location filename="../plugin.py" line="392"/>
         <source>casaGeoTools Settings</source>
         <translation>casaGeoTools-Einstellungen</translation>
     </message>
@@ -520,12 +520,6 @@
         <source>Request ID</source>
         <comment>Parameter</comment>
         <translation>Verarbeitungs-ID</translation>
-    </message>
-    <message>
-        <location filename="../processing/poi.py" line="189"/>
-        <source>Limit (field)</source>
-        <comment>Parameter</comment>
-        <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
         <location filename="../processing/poi.py" line="207"/>
@@ -581,9 +575,15 @@
     </message>
     <message>
         <location filename="../processing/poi.py" line="179"/>
-        <source>Limit</source>
+        <source>Limit of results</source>
         <comment>Parameter</comment>
         <translation>Ergebnislimit</translation>
+    </message>
+    <message>
+        <location filename="../processing/poi.py" line="189"/>
+        <source>Limit of results (field)</source>
+        <comment>Parameter</comment>
+        <translation>Feld für Ergebnislimit</translation>
     </message>
     <message>
         <location filename="../processing/poi.py" line="200"/>
@@ -630,7 +630,7 @@
     <message>
         <location filename="../processing/poi.py" line="409"/>
         <source>Searching for POIs</source>
-        <translation>Suche nach POIs</translation>
+        <translation>Suche nach POI</translation>
     </message>
 </context>
 <context>
@@ -1219,13 +1219,13 @@
     </message>
     <message>
         <location filename="../translations.py" line="98"/>
-        <source>Outgoing (From)</source>
+        <source>From</source>
         <comment>Direction type</comment>
         <translation>Vom Startpunkt weg</translation>
     </message>
     <message>
         <location filename="../translations.py" line="99"/>
-        <source>Incoming (To)</source>
+        <source>To</source>
         <comment>Direction type</comment>
         <translation>Zum Zielpunkt hin</translation>
     </message>
