@@ -83,8 +83,10 @@ class CasaGeoToolsOptionsPage(QgsOptionsPageWidget):
 
     @override
     def apply(self) -> None:
-        self._plugin.options.apikey.setValue(self._ui.apikeyLineEdit.text())
-        self._plugin.options.language.setValue(self._ui.languagePrefLineEdit.text())
+        self._plugin.options.apikey.setValue(self._ui.apikeyLineEdit.text().strip())
+        self._plugin.options.language.setValue(
+            self._ui.languagePrefLineEdit.text().strip()
+        )
         self._plugin.options.unitSystem.setValue(
             self._ui.unitsPrefComboBox.currentData()
         )
