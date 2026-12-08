@@ -83,6 +83,7 @@ class CasaGeoToolsProcessingProvider(QgsProcessingProvider):
         from .isoline import CasaGeoToolsIsolineAlgorithm as Isoline
         from .poi import CasaGeoToolsPoiAlgorithm as Poi
         from .routes import CasaGeoToolsRoutesAlgorithm as Routes
+        from .tsp import CasaGeoToolsTspAlgorithm as Tsp
 
         self.addAlgorithm(Geocode(self.plugin, mode=Geocode.Mode.SINGLE))
         self.addAlgorithm(Geocode(self.plugin, mode=Geocode.Mode.BATCH))
@@ -93,6 +94,7 @@ class CasaGeoToolsProcessingProvider(QgsProcessingProvider):
         self.addAlgorithm(Routes(self.plugin, mode=Routes.Mode.SINGLE))
         self.addAlgorithm(Routes(self.plugin, mode=Routes.Mode.BATCH))
         self.addAlgorithm(Routes(self.plugin, mode=Routes.Mode.LINESEGMENT))
+        self.addAlgorithm(Tsp(self.plugin))
 
     # @override
     # def longName(self):

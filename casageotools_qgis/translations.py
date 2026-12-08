@@ -38,6 +38,9 @@ class CasaGeoToolsTranslations:
     routing_mode_map: dict[str, str]
     direction_type_map: dict[str, str]
     avoidable_feature_map: dict[str, str]
+    # Logistics
+    clustering_mode_map: dict[str, str]
+    optimization_target_map: dict[str, str]
 
     def __init__(self, plugin: "CasaGeoToolsPlugin") -> None:
         self.plugin = plugin
@@ -111,6 +114,9 @@ class CasaGeoToolsTranslations:
             "uTurns": self.__tr("U-turns", "Avoidable feature"),
         }
 
+        self.clustering_mode_map = {}  # TODO
+        self.optimization_target_map = {}  # TODO
+
     def translateUnitSystem(self, unit_system: str, /) -> str:
         return self.unit_system_map.get(unit_system, unit_system)
 
@@ -140,3 +146,11 @@ class CasaGeoToolsTranslations:
 
     def translateAvoidableFeature(self, avoidable_feature: str, /) -> str:
         return self.avoidable_feature_map.get(avoidable_feature, avoidable_feature)
+
+    def translateClusteringMode(self, clustering_mode: str, /) -> str:
+        return self.clustering_mode_map.get(clustering_mode, clustering_mode)
+
+    def translateOptimizationTarget(self, optimization_target: str, /) -> str:
+        return self.optimization_target_map.get(
+            optimization_target, optimization_target
+        )
