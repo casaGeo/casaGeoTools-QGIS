@@ -196,7 +196,7 @@
         <location filename="../processing/geocode.py" line="417"/>
         <source>Locations</source>
         <comment>Output Layer</comment>
-        <translation>Orte</translation>
+        <translation>Standorte</translation>
     </message>
     <message>
         <location filename="../processing/geocode.py" line="425"/>
