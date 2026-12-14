@@ -269,7 +269,7 @@ class CasaGeoToolsGeocodeAlgorithm(CasaGeoToolsProcessingAlgorithm):
             QgsProcessingParameterString(
                 self.COUNTRY,
                 self.__tr("Country", "Parameter"),
-                optional=False,
+                optional=(self.mode != self.Mode.SINGLE),
             )
         )
         self._addParameter(
